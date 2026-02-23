@@ -1,5 +1,7 @@
 package program;
 
+import expressions.Variable;
+
 import java.util.Map;
 
 public interface ExecutionState {
