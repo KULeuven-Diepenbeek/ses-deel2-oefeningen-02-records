@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'be.kuleuven'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation('be.kuleuven:oef05-expressies')
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation('org.assertj:assertj-core:3.27.7')
+}
+
+test {
+    useJUnitPlatform()
+}
