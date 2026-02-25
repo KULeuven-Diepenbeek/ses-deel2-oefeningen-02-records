@@ -11,7 +11,7 @@ public class EmailTests {
 
     @Test
     public void rejects_no_at_sign() {
-        assertThatIllegalArgumentException().isThrownBy(() -> new Email("mymailaddress"));
+        assertThatIllegalArgumentException().isThrownBy(() -> new Email("mymailaddress.com"));
     }
 
     @Test

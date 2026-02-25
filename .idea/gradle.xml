@@ -75,6 +75,16 @@
           </set>
         </option>
       </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/voorbeelden-les" />
+        <option name="gradleHome" value="" />
+        <option name="gradleJvm" value="25" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/voorbeelden-les" />
+          </set>
+        </option>
+      </GradleProjectSettings>
     </option>
   </component>
 </project>
