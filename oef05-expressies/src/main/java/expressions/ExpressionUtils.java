@@ -91,9 +91,9 @@ public class ExpressionUtils {
             // d/dx c = 0
             case Literal _ ->
                     new Literal(0);
-            // d/dx x^c = c * x^(c-1)
+            // d/dx f(x)^c = c * f(x)^(c-1) * d/dx f(x)
             case Power(Expression base, Literal(var exp)) when base.contains(var) ->
-                    simplify(new Product(new Literal(exp), new Power(base, new Literal(exp - 1))));
+                    simplify(new Product(new Literal(exp), new Product(new Power(base, new Literal(exp - 1)), differentiate(base, var))));
             // d/dx y^c = 0
             case Power(Expression _, Literal(var _)) ->
                     new Literal(0);
